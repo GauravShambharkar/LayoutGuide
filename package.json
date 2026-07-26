@@ -1,14 +1,40 @@
 {
-  "name": "layout_guide",
-  "version": "0.1.0",
-  "private": true,
+  "name": "layout-guide-react",
+  "version": "1.0.0",
+  "description": "Figma-style layout grid guides (Columns, Rows, Grid) for React & Next.js applications.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "react",
+    "nextjs",
+    "figma",
+    "layout-guide",
+    "grid",
+    "columns",
+    "rows",
+    "design-system",
+    "ui-components"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:package": "tsup",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "lucide-react": "^1.27.0",
     "next": "16.2.12",
     "react": "19.2.4",
     "react-dom": "19.2.4"
@@ -21,6 +47,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
     "tailwindcss": "^4",
+    "tsup": "^8.5.1",
     "typescript": "^5"
   }
 }
